@@ -1,6 +1,17 @@
 Ejercicio Final de TecParla
 ===========================
 
+Nombre y apellidos
+------------------
+
+> [!Important]
+> Introduzca a continuación su nombre y apellidos:
+>
+> Fulano Mengano Zutano
+
+Instrucciones
+-------------
+
 El alumno debe realizar un *fork* del repositorio GitHub del trabajo final. A partir de ese momento, deberá trabajar
 con una copia local de su fork.
 
