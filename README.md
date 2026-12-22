@@ -54,7 +54,37 @@ Por ejemplo:
 
 y
 
-![eps.png](imagenes/eps.png)
+**Dependencia de la exactitud con el umbral `eps`**:
+
+| `eps` | **0.00001** | **0.1** | **1** | **10** | **100** | **1000** |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Exac** | 72.50 % | 76.80 % | 82.25 % | 84.70 % | 76.55 % | 61.45 % |
+
+o (usando HTML)
+
+<table border="1">
+  <caption><b>Dependencia de la exactitud con el umbral <code>eps</code></b></caption>
+  <tbody>
+    <tr>
+      <td align="left"><code>eps</code></td>
+      <td align="center"><b>0.00001</b></td>
+      <td align="center"><b>0.1</b></td>
+      <td align="center"><b>1</b></td>
+      <td align="center"><b>10</b></td>
+      <td align="center"><b>100</b></td>
+      <td align="center"><b>1000</b></td>
+    </tr>
+    <tr>
+      <td align="left"><b>Exac</b></td>
+      <td align="center">72.50 %</td>
+      <td align="center">76.80 %</td>
+      <td align="center">82.25 %</td>
+      <td align="center">84.70 %</td>
+      <td align="center">76.55 %</td>
+      <td align="center">61.45 %</td>
+    </tr>
+  </tbody>
+</table>
 
 También se deberá presentar una figura con seis gráficas que muestren el modelo de cada una de las cinco
 vocales y la comparación de las cinco. Algo semejante a la figura siguiente:
@@ -107,8 +137,8 @@ Deberá implementar el perceptrón multicapa y optimizar:
 ### Optimización de la exactitud del reconocimiento
 
 Deberá seleccionarse el mejor sistema posible, usando la combinación de técnicas y parámetros que se consideren óptimos.
-Este sistema será el implementado al ejecutar el script `ramses/todo.sh` sin modificaciones ni argumentos. Es decir, el
-profesor ejecutará la orden `ramses/todo.sh` y el resultado que se obtenga será el resultado que considere de cara a la
+Este sistema será el implementado al ejecutar el script `ramses/todo.py` sin modificaciones ni argumentos. Es decir, el
+profesor ejecutará la orden `ramses/todo.py` y el resultado que se obtenga será el resultado que considere de cara a la
 evaluación del trabajo.
 
 Evaluación del trabajo
@@ -129,10 +159,25 @@ La evaluación del trabajo presentado considerará los aspectos siguientes; más
   tablas y demás adornos que hagan de él una buena herramienta de venta.
 - Presentación oral del trabajo y defensa del mismo.
 
-Entrega y presentación oral
----------------------------
+Entrega Final
+-------------
 
-Una vez completado, el alumno realizará un *pull-request* no más tarde del **domingo, 24 de enero**, a medianoche. El **martes,
+Una vez completado el trabajo, el alumno realizará un *pull-request* no más tarde del **domingo, 24 de enero**, a medianoche.
+
+El repositorio deberá incluir:
+
+- El documento README.md con las respuestas a las cuestiones planteadas en el mismo.
+- Todo el código necesario para reproducir los resultados presentados, incluyendo las gráficas solicitadas.
+- El script **`ramses/todo.py`** que, ejecutado tal cual se entregue, reproducirá el mejor resultado obtenido
+  sobre la base de datos de desarrollo (**`Gui/devel.gui`**) y realizará también el reconocimiento de la
+  base de datos de evaluación (**`Gui/test.gui`**).
+  - Por si acaso el script diera algún problema en su ejecución, asegúrese también de incluir el resultado
+    del reconocimiento de la base de datos de evaluación en el directorio **`Res`**
+
+Presentación Oral
+-----------------
+
+El **martes,
 26 de enero**, se realizará una presentación/defensa del trabajo usando la sala Meet de la asignatura. La duración de la
 defensa será de unos diez minutos de presentación por parte del alumno, seguidos de otros diez dedicados a preguntas y
 respuestas.
