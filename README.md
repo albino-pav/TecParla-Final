@@ -56,11 +56,11 @@ y
 
 **Dependencia de la exactitud con el umbral `eps`**:
 
-| `eps` | **0.00001** | **0.1** | **1** | **10** | **100** | **1000** |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Exac** | 72.50 % | 76.80 % | 82.25 % | 84.70 % | 76.55 % | 61.45 % |
+|  `eps`   | **0.00001** | **0.1** |  **1**  |  **10** | **100** | **1000** |
+| :------- | :---------: | :-----: | :-----: | :-----: | :-----: | :------: |
+| **Exac** |   72.50 %   | 76.80 % | 82.25 % | 84.70 % | 76.55 % | 61.45 %  |
 
-o (usando HTML)
+o (usando HTML, si se desea poner tablas más complejas)
 
 <table border="1">
   <caption><b>Dependencia de la exactitud con el umbral <code>eps</code></b></caption>
@@ -140,6 +140,18 @@ Deberá seleccionarse el mejor sistema posible, usando la combinación de técni
 Este sistema será el implementado al ejecutar el script `ramses/todo.py` sin modificaciones ni argumentos. Es decir, el
 profesor ejecutará la orden `ramses/todo.py` y el resultado que se obtenga será el resultado que considere de cara a la
 evaluación del trabajo.
+
+#### Mejor resultado sobre la base de datos de desarrollo
+
+
+
+> [!Important]
+> Introduzca a continuación sendas tablas con la matriz de confusión y la exactitud alcanzadas con su mejor sistema de
+> reconocimiento:
+>
+> | Exac: | XX.X % |
+> | ----- | ------ |
+
 
 Evaluación del trabajo
 ----------------------
